@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Thato Maja 👋</h1>
 <p align="center"><b>Junior Data Engineer & Data Scientist · MSc student, Centre for Space Research (NWU)</b><br/>South Africa 🇿🇦</p>
 
-I'm a **Junior Data Engineer and Data Scientist** and a **Master of Science student at the Centre for Space Research,
+I'm a **Junior Data Engineer and Data Scientist** and a **Master of Science in Astrophysical Sciences student at the Centre for Space Research,
 North-West University**. I build reliable, tested data pipelines and turn messy public data into clear answers.
 
 My MSc research covers ionosphere-thermosphere coupling, cosmic-ray modulation and geomagnetic storms. That's where I
