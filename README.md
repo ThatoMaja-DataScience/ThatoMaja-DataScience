@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Thato Maja 👋</h1>
-<p align="center"><b>Junior Data Engineer & Data Scientist · MSc student, Centre for Space Research (NWU)</b><br/>South Africa 🇿🇦</p>
+<h1 align="center">Hi, I'm Thato Maja </h1>
+<p align="center"><b>Junior Data Engineer & Data Scientist · MSc student, Centre for Space Research (NWU)</b><br/>South Africa </p>
 
 I'm a **Junior Data Engineer and Data Scientist** and a **Master of Science in Astrophysical Sciences student at the Centre for Space Research,
 North-West University**. I build reliable, tested data pipelines and turn messy public data into clear answers.
@@ -10,7 +10,7 @@ learned to treat data quality, reproducibility and honest statistics as non-nego
 
 ---
 
-### 🛠️ Tech stack
+### Tech stack
 
 **Languages & data**
 <br/>
@@ -41,7 +41,7 @@ learned to treat data quality, reproducibility and honest statistics as non-nego
 
 ---
 
-### 🚀 Featured projects
+###  Featured projects
 
 | Project | What it shows | Stack |
 |---|---|---|
@@ -52,7 +52,7 @@ learned to treat data quality, reproducibility and honest statistics as non-nego
 
 ---
 
-### 🔭 Research
+### Research
 
 - Ionosphere-thermosphere coupling and South Africa's GNSS response to major geomagnetic storms (Solar Cycles 23–25)
 - Galactic cosmic-ray modulation and heliospheric physics
